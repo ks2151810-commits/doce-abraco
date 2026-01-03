@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Doce Abraço | Doces Artesanais</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --rosa:#F2B6C1;
+  --rosa-claro:#F9DCE2;
+  --marrom:#5A3E2B;
+  --bege:#FFF6ED;
+  --branco:#FFFFFF;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins', sans-serif;
+  background:var(--bege);
+  color:var(--marrom);
+  line-height:1.6;
+}
+
+header{
+  background:linear-gradient(135deg, var(--rosa), var(--rosa-claro));
+  padding:60px 20px;
+  text-align:center;
+}
+
+header h1{
+  font-family:'Playfair Display', serif;
+  font-size:3rem;
+}
+
+header p{
+  margin-top:10px;
+  font-size:1.1rem;
+}
+
+nav{
+  margin-top:25px;
+}
+
+nav a{
+  margin:0 12px;
+  text-decoration:none;
+  color:var(--marrom);
+  font-weight:500;
+  position:relative;
+}
+
+nav a::after{
+  content:'';
+  width:0;
+  height:2px;
+  background:var(--marrom);
+  position:absolute;
+  left:0;
+  bottom:-5px;
+  transition:.3s;
+}
+
+nav a:hover::after{
+  width:100%;
+}
+
+main{
+  max-width:1200px;
+  margin:auto;
+  padding:80px 20px;
+}
+
+section{
+  margin-bottom:120px;
+}
+
+section h2{
+  font-family:'Playfair Display', serif;
+  font-size:2.2rem;
+  margin-bottom:10px;
+}
+
+section p{
+  max-width:600px;
+  margin-bottom:40px;
+}
+
+.cards{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:var(--branco);
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 12px 30px rgba(0,0,0,.08);
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-8px);
+}
+
+.card h3{
+  font-family:'Playfair Display', serif;
+  margin-bottom:10px;
+}
+
+footer{
+  background:linear-gradient(135deg, var(--rosa), var(--rosa-claro));
+  text-align:center;
+  padding:30px;
+  font-size:.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>Doce Abraço</h1>
+  <p>Doces artesanais feitos para aquecer o coração</p>
+
+  <nav>
+    <a href="#classicos">Clássicos</a>
+    <a href="#cafe">Café & Conforto</a>
+    <a href="#especial">Linha Especial</a>
+    <a href="#kits">Kits</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+
+<section id="classicos">
+  <h2>🍫 Clássicos do Abraço</h2>
+  <p>Receitas tradicionais, feitas com ingredientes selecionados e muito carinho.</p>
+  <div class="cards">
+    <div class="card"><h3>Brigadeiro Tradicional</h3><p>Cremoso, intenso e inesquecível.</p></div>
+    <div class="card"><h3>Brigadeiro Meio Amargo</h3><p>Equilíbrio perfeito de sabor.</p></div>
+    <div class="card"><h3>Beijinho</h3><p>Suave, delicado e aconchegante.</p></div>
+    <div class="card"><h3>Doce de Leite Artesanal</h3><p>Cozido lentamente, como manda a tradição.</p></div>
+  </div>
+</section>
+
+<section id="cafe">
+  <h2>☕ Café & Conforto</h2>
+  <p>Perfeitos para acompanhar um café passado na hora.</p>
+  <div class="cards">
+    <div class="card"><h3>Brownie Tradicional</h3></div>
+    <div class="card"><h3>Brownie Recheado</h3></div>
+    <div class="card"><h3>Cookies Artesanais</h3></div>
+    <div class="card"><h3>Pão de Mel</h3></div>
+    <div class="card"><h3>Palha Italiana</h3></div>
+  </div>
+</section>
+
+<section id="especial">
+  <h2>✨ Linha Especial</h2>
+  <p>Criações exclusivas e edições limitadas.</p>
+  <div class="cards">
+    <div class="card"><h3>Brigadeiro de Pistache</h3></div>
+    <div class="card"><h3>Brigadeiro de Café</h3></div>
+    <div class="card"><h3>Cocada Cremosa</h3></div>
+    <div class="card"><h3>Doce da Semana</h3></div>
+  </div>
+</section>
+
+<section id="kits">
+  <h2>🎁 Kits & Presentes</h2>
+  <p>Porque presentear também é um gesto de amor.</p>
+  <div class="cards">
+    <div class="card"><h3>Kit Abraço Doce</h3></div>
+    <div class="card"><h3>Kit Café da Tarde</h3></div>
+    <div class="card"><h3>Kit Especial</h3></div>
+  </div>
+</section>
+
+<section id="contato">
+  <h2>📞 Contato</h2>
+  <p>Encomende, tire dúvidas ou fale com a gente.</p>
+  <div class="cards">
+    <div class="card">
+      <p><strong>WhatsApp:</strong> (15) 99704-5249</p>
+      <p><strong>Instagram:</strong> @doceabraco</p>
+      <p>Produção artesanal, feita com amor em cada detalhe.</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <p>© 2026 Doce Abraço • Doces artesanais com alma</p>
+</footer>
+
+</body>
+</html>
